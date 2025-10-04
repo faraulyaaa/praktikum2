@@ -11,10 +11,10 @@ function curl($url){
 // Ambil data JSON dari localhost
 $send = curl("http://localhost/rekayasaweb/pertemuan2/getWisata.php");
 
-// Ubah JSON ke array asosiatif
+// Ubah JSON ke array 
 $data = json_decode($send, TRUE);
 
-// Tampilkan dalam bentuk tabel HTML
+// Tampilan tabel
 echo "<table border='1' cellspacing='0' cellpadding='8'>";
 echo "<tr>
         <th>KOTA</th>
